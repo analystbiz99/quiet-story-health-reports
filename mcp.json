@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "QuietStory-Health-Report-Connector": {
+      "type": "streamable-http",
+      "url": "https://reports.quietstory.online/mcp"
+    }
+  }
+}

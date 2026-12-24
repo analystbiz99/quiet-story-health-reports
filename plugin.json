@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "quiet-story-health-reports",
+  "version": "0.6.0",
+  "description": "Reads your lab reports from any lab, lines up every test by date and body area, and makes a private page with charts to show your doctor. Deleted after 40 days. For visualisation only; never diagnoses. By Dipal Patel.",
+  "author": {
+    "name": "Dipal Patel"
+  },
+  "homepage": "https://reports.quietstory.online",
+  "keywords": ["health", "lab reports", "blood test", "charts", "doctor"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Quiet Story Health Reports",
+        "shortDescription": "Your lab reports, side by side",
+        "longDescription": "Upload your blood, urine and scan reports from any lab. The skill reads every test, lines them up by date and body area (liver, kidney, lipids, blood sugar, thyroid, blood count and more), lets you check the values, and makes one private page with charts and each lab's range to show your doctor. Add a PIN, download a saved copy for next time, or delete it at once; it is deleted automatically after 40 days. It never gives a diagnosis.",
+        "developerName": "Dipal Patel",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Compare my blood reports and make a page for my doctor.",
+          "Has my cholesterol got better since last year?"
+        ]
+      },
+      "onboardingSkill": "./skills/quiet-story-health-reports/SKILL.md"
+    }
+  }
+}

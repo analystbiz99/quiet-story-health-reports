@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "QuietStory-Health-Report-Connector": {
+      "type": "http",
+      "url": "https://reports.quietstory.online/mcp"
+    }
+  }
+}

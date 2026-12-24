@@ -1,0 +1,8 @@
+{
+  "name": "quiet-story-health-reports",
+  "version": "0.6.0",
+  "description": "Reads your lab reports from any lab, lines up every test by date and body area, and makes a private page with charts to show your doctor. Deleted after 40 days. For visualisation only; never diagnoses. By Dipal Patel.",
+  "author": {
+    "name": "Dipal Patel"
+  }
+}
